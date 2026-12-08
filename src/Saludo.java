@@ -4,6 +4,6 @@ public class Saludo {
     }
 
     public static String saludar(String nombre) {
-        return "Bienvenido, " + nombre + "!";
+        return "cambio numero 2 nombre, " + nombre + "!";
     }
 }
