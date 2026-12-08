@@ -1,6 +1,6 @@
 public class Saludo {
     public static void main(String[] args) {
-        System.out.println("Fernan");
+        System.out.println(saludar("Fernan"));
     }
 
     public static String saludar(String nombre) {
